@@ -1,0 +1,28 @@
+
+# Python environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Environment and system files
+.env
+.DS_Store
+Thumbs.db
+
+# Dataset files (download separately)
+data/
+
+# Large intermediate feature files
+outputs/features/
+
+# Intermediate numerical data
+outputs/confusion_matrix.npy
+
+# Temporary files
+*.tmp
+*.log

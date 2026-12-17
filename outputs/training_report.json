@@ -1,0 +1,10 @@
+{
+    "model": "NumPy Softmax Classifier",
+    "feature_extractor": "Custom HOG",
+    "training_images": 31367,
+    "validation_images": 7842,
+    "number_of_classes": 43,
+    "epochs": 100,
+    "best_validation_accuracy": 0.9171129813823005,
+    "training_time_seconds": 5.85
+}
